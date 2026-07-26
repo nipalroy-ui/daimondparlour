@@ -1,0 +1,810 @@
+/* ===========================
+   DIAMOND BEAUTY SALON
+   PREMIUM STYLE
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0b0b0b;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Gold Color */
+
+:root{
+
+--gold:#d4af37;
+
+--black:#111;
+
+--pink:#ff5c8a;
+
+--white:#ffffff;
+
+}
+
+/* Loader */
+
+#loader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:#000;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:99999;
+
+}
+
+.loader-content{
+
+text-align:center;
+
+animation:fadeIn 1.5s;
+
+}
+
+.loader-logo{
+
+width:140px;
+
+animation:logoFloat 3s infinite;
+
+}
+
+.loader-content h2{
+
+margin-top:15px;
+
+font-size:32px;
+
+color:var(--gold);
+
+}
+
+.loader-content p{
+
+color:#ddd;
+
+margin-top:10px;
+
+}
+
+@keyframes logoFloat{
+
+0%{transform:translateY(0);}
+
+50%{transform:translateY(-10px);}
+
+100%{transform:translateY(0);}
+
+}
+
+@keyframes fadeIn{
+
+from{opacity:0;}
+
+to{opacity:1;}
+
+}
+
+/* Header */
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+padding:15px 60px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(0,0,0,.75);
+
+backdrop-filter:blur(15px);
+
+z-index:999;
+
+}
+
+.logo img{
+
+height:70px;
+
+animation:glow 2s infinite;
+
+}
+
+@keyframes glow{
+
+0%{
+
+filter:drop-shadow(0 0 5px gold);
+
+}
+
+50%{
+
+filter:drop-shadow(0 0 20px gold);
+
+}
+
+100%{
+
+filter:drop-shadow(0 0 5px gold);
+
+}
+
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+gap:35px;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:#fff;
+
+font-size:16px;
+
+transition:.4s;
+
+}
+
+nav a:hover{
+
+color:var(--gold);
+
+}
+
+.call{
+    margin-left: 15px;
+}
+
+.call a{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--gold);
+    color: #000;
+    padding: 12px 16px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.call a:hover{
+
+transform:scale(1.05);
+
+}
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+
+background:url("../images/hero.jpg") center center/cover no-repeat;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+position:relative;
+
+text-align:center;
+
+}
+
+.overlay{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.60);
+
+}
+
+.hero-content{
+
+position:relative;
+
+z-index:2;
+
+}
+
+.hero-logo{
+
+width:180px;
+
+margin-bottom:20px;
+
+animation:logoFloat 3s infinite;
+
+}
+
+.hero h1{
+
+font-size:60px;
+
+color:#fff;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+margin-bottom:35px;
+
+color:#ddd;
+
+}
+
+.hero-btn{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.gold-btn{
+
+background:var(--gold);
+
+padding:15px 35px;
+
+border-radius:40px;
+
+text-decoration:none;
+
+color:#000;
+
+font-weight:600;
+
+transition:.4s;
+
+display:inline-block;
+
+}
+
+.gold-btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+.dark-btn{
+
+border:2px solid var(--gold);
+
+padding:15px 35px;
+
+border-radius:40px;
+
+text-decoration:none;
+
+color:#fff;
+
+transition:.4s;
+
+}
+
+.dark-btn:hover{
+
+background:var(--gold);
+
+color:#000;
+
+}
+/* ===========================
+SECTION TITLE
+=========================== */
+
+section{
+    padding:90px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    font-size:42px;
+    color:var(--gold);
+    margin-bottom:10px;
+}
+
+.title p{
+    color:#ccc;
+    font-size:18px;
+}
+
+/* ===========================
+BRIDAL & ACADEMY CARDS
+=========================== */
+
+.card{
+    background:#171717;
+    border:1px solid rgba(212,175,55,.3);
+    border-radius:18px;
+    margin-bottom:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:var(--gold);
+    box-shadow:0 15px 40px rgba(212,175,55,.25);
+}
+
+/* Accordion */
+
+.accordion{
+    width:100%;
+    background:none;
+    color:#fff;
+    border:none;
+    padding:22px;
+    cursor:pointer;
+    font-size:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-weight:600;
+}
+
+.accordion span{
+    color:var(--gold);
+    font-size:15px;
+}
+
+.panel{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .5s ease;
+    padding:0 22px;
+}
+
+.panel.active{
+    padding:20px 22px 30px;
+}
+
+.panel h3{
+    color:var(--gold);
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:30px;
+    color:var(--pink);
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+.panel ul{
+    list-style:none;
+    margin-bottom:25px;
+}
+
+.panel ul li{
+    padding:10px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+/* ===========================
+COUNTER
+=========================== */
+
+.counter-section{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.counter-box{
+    background:#171717;
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    border:1px solid rgba(212,175,55,.3);
+}
+
+.counter-box h2{
+    font-size:42px;
+    color:var(--gold);
+}
+
+.counter-box p{
+    margin-top:12px;
+    color:#ddd;
+}
+
+/* ===========================
+WHY CHOOSE US
+=========================== */
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.why-card{
+    background:#171717;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.why-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 35px rgba(212,175,55,.25);
+}
+
+.why-card i{
+    font-size:45px;
+    color:var(--gold);
+    margin-bottom:18px;
+}
+
+.why-card h3{
+    margin-bottom:12px;
+}
+
+.why-card p{
+    color:#ccc;
+}
+
+/* ===========================
+GALLERY
+=========================== */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.gallery img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 30px rgba(212,175,55,.30);
+}
+/* ===========================
+BOOKING SECTION
+=========================== */
+
+.booking form{
+    max-width:700px;
+    margin:auto;
+}
+
+.booking input,
+.booking select,
+.booking textarea{
+    width:100%;
+    padding:16px;
+    margin:12px 0;
+    background:#1a1a1a;
+    color:#fff;
+    border:1px solid rgba(212,175,55,.3);
+    border-radius:12px;
+    font-size:16px;
+    outline:none;
+}
+
+.booking textarea{
+    height:140px;
+    resize:none;
+}
+
+.booking button{
+    width:100%;
+    border:none;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+/* ===========================
+CONTACT
+=========================== */
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.contact-box{
+    background:#171717;
+    border-radius:18px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.contact-box:hover{
+    transform:translateY(-8px);
+    border:1px solid var(--gold);
+}
+
+.contact-box h3{
+    color:var(--gold);
+    margin-bottom:12px;
+}
+
+.contact-box a{
+    color:#fff;
+    text-decoration:none;
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:50px 20px;
+    margin-top:80px;
+}
+
+.footer-logo{
+    width:120px;
+    margin-bottom:15px;
+}
+
+footer h2{
+    color:var(--gold);
+}
+
+footer p{
+    color:#bbb;
+    margin:10px 0;
+}
+
+.social{
+    margin:25px 0;
+}
+
+.social a{
+    display:inline-block;
+    margin:8px;
+    color:#fff;
+    text-decoration:none;
+    border:1px solid var(--gold);
+    padding:10px 20px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.social a:hover{
+    background:var(--gold);
+    color:#000;
+}
+
+/* ===========================
+FLOATING BUTTONS
+=========================== */
+
+.whatsapp,
+.call{
+    position:fixed;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    color:#fff;
+    text-decoration:none;
+    z-index:999;
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+}
+
+.whatsapp{
+    right:20px;
+    bottom:100px;
+    background:#25D366;
+}
+
+.call{
+    right:20px;
+    bottom:25px;
+    background:var(--gold);
+    color:#000;
+}
+
+/* ===========================
+CUSTOM SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--gold);
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+header{
+padding:15px 20px;
+flex-wrap:wrap;
+}
+
+nav ul{
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.counter-section,
+.why-grid,
+.contact-grid{
+grid-template-columns:1fr;
+}
+
+.gallery{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:576px){
+
+.hero{
+padding:20px;
+}
+
+.hero-logo{
+width:120px;
+}
+
+.hero h1{
+font-size:28px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.gallery{
+grid-template-columns:1fr;
+}
+
+.gold-btn,
+.dark-btn{
+width:100%;
+text-align:center;
+}
+
+.logo img{
+height:55px;
+}
+
+}
+
+/* ===========================
+END
+=========================== */
+.lightbox{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:12px;
+}
+
+.lightbox .close{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:40px;
+    color:#fff;
+    cursor:pointer;
+}
+
+.gallery-item img{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.gallery-item img:hover{
+    transform:scale(1.05);
+}
